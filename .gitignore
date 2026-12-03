@@ -221,3 +221,44 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# FoodGuard local data, models, secrets, and agent files.
+# These rules are added for the documentation baseline. They do not remove the rules above.
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+kaggle.json
+**/kaggle.json
+
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+
+models/
+checkpoints/
+artifacts/
+runs/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+.ipython/
+logs/
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+.cursor/
+.agents/
+.claude/
+scripts/
+automation/
+skills-lock.json
+AGENTS.md
+docs/agent-workflow/
