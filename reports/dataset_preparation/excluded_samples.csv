@@ -1,0 +1,5 @@
+image_path,sha256,original_produce_folder,canonical_produce,freshness,exclusion_reason,duplicate_group_id
+Freshness44/Carrot_Fresh/freshCarrot (534).jpg,503d881f7cf8488e6681a51ea340ce70c0db15004ec023ebf6ba9846c0effc7a,Carrot,Carrot,Fresh,Gate 3: byte-identical image with conflicting freshness label,exact_dup_cross_class_1
+Freshness44/Carrot_Fresh/freshCarrot (536).jpg,9d5754372d08d38115fcf99fe1ef0ff945e6c02c0db86cc6cb10221fbbe92d6d,Carrot,Carrot,Fresh,Gate 3: byte-identical image with conflicting freshness label,exact_dup_cross_class_2
+Freshness44/Carrot_Rotten/rottenCarrot (31).jpg,503d881f7cf8488e6681a51ea340ce70c0db15004ec023ebf6ba9846c0effc7a,Carrot,Carrot,Rotten,Gate 3: byte-identical image with conflicting freshness label,exact_dup_cross_class_1
+Freshness44/Carrot_Rotten/rottenCarrot (527).jpg,9d5754372d08d38115fcf99fe1ef0ff945e6c02c0db86cc6cb10221fbbe92d6d,Carrot,Carrot,Rotten,Gate 3: byte-identical image with conflicting freshness label,exact_dup_cross_class_2

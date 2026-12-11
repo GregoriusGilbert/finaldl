@@ -1,0 +1,22 @@
+class_index,canonical_english_name,indonesian_name,produce_category,original_dataset_folder_names,freshness_available,eligible_sample_count,retain_in_v2,notes
+0,Apple,Apel,fruit_international,"Apple_Fresh; Apple_Rotten",yes,7731,yes,High volume; Fresh/Rotten both abundant
+1,Banana,Pisang,fruit_tropical,"Banana_Fresh; Banana_Rotten",yes,7118,yes,Balanced Fresh/Rotten
+2,Bellpepper,Paprika / Cabai besar,vegetable,"Bellpepper_Fresh; Bellpepper_Rotten",yes,3742,yes,Spelling Bellpepper (dataset); not chili pepper
+3,Bitter_Gourd,Pare,vegetable,"Bitter_Gourd_Fresh; Bitter_Gourd_Rotten",yes,684,yes,Low count; visually distinct gourd
+4,Carrot,Wortel,vegetable,"Carrot_Fresh; Carrot_Rotten",yes,1110,yes,4 paths excluded (cross-class exact dupes)
+5,Cucumber,Ketimun,vegetable,"Cucumber_Fresh; Cucumber_Rotten",yes,1525,yes,
+6,Grape,Anggur,fruit_international,"Grape_Fresh; Grape_Rotten; Grapes_Fresh; Grapes_Rotten",yes,915,yes,Gate 3 merge: Grapes → Grape
+7,Guava,Jambu biji / Jambu,fruit_tropical,"Guava_Fresh; Guava_Rotten",yes,2681,yes,
+8,Jujube,Bidara / Jujube,fruit_tropical,"Jujube_Fresh; Jujube_Rotten",yes,400,yes,Fixed 200+200 Fresh/Rotten in source folders
+9,Kaki,Kesemak / Kaki,fruit_international,"Kaki_Fresh; Kaki_Rotten",yes,885,yes,Persimmon (dataset label Kaki)
+10,Lime,Jeruk nipis,fruit_tropical,"Lime_Fresh; Lime_Rotten",yes,2179,yes,May confuse with Lemon in V2 if added
+11,Mango,Mangga,fruit_tropical,"Mango_Fresh; Mango_Rotten",yes,982,yes,
+12,Orange,Jeruk,fruit_international,"Orange_Fresh; Orange_Rotten",yes,6607,yes,Dataset does not separate mandarin variants
+13,Papaya,Pepaya,fruit_tropical,"Papaya_Fresh; Papaya_Rotten",yes,543,yes,Imbalanced Fresh vs Rotten counts
+14,Peach,Persik,fruit_international,"Peach_Fresh; Peach_Rotten",yes,1009,yes,
+15,Pear,Pir,fruit_international,"Pear_Fresh; Pear_Rotten",yes,604,yes,Strong Fresh/Rotten imbalance (504 vs 100)
+16,Pomegranate,Delima,fruit_international,"Pomegranate_Fresh; Pomegranate_Rotten",yes,7527,yes,Largest class; heavy Fresh bias
+17,Potato,Kentang,vegetable,"Potato_Fresh; Potato_Rotten",yes,1164,yes,
+18,Strawberry,Stroberi,fruit_international,"Strawberry_Fresh; Strawberry_Rotten",yes,1598,yes,
+19,Tomato,Tomat,vegetable,"Tomato_Fresh; Tomato_Rotten",yes,4409,yes,Botanical fruit; kept as produce vegetable in V1
+20,Watermelon,Semangka,fruit_tropical,"Watermelon_Fresh; Watermelon_Rotten",yes,201,yes,Smallest class; severe imbalance

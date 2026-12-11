@@ -1,0 +1,51 @@
+proposed_v2_index,canonical_english_name,indonesian_name,category,v1_status,dataset_availability_estimate,priority,visual_confusion_notes
+0,Apple,Apel,international_fruit,v1_existing,known_v1_freshness44,high,Pear; some citrus staged similarly
+1,Banana,Pisang,tropical_fruit,v1_existing,known_v1_freshness44,high,Plantain not in taxonomy
+2,Bellpepper,Paprika,vegetable,v1_existing,known_v1_freshness44,high,Chili pepper; Tomato shape in some shots
+3,Bitter_Gourd,Pare,vegetable,v1_existing,known_v1_freshness44,medium,Cucumber/Zucchini gourd confusion
+4,Broccoli,Broccoli,vegetable,v2_new,needs_research,medium,Cauliflower (not in list)
+5,Cabbage,Kol,vegetable,v2_new,needs_research,medium,Lettuce at distance
+6,Carrot,Wortel,vegetable,v1_existing,known_v1_freshness44,high,Sweet_Potato color overlap when cut
+7,Cantaloupe,Melon,international_fruit,v2_new,needs_research,medium,Watermelon; Honeydew
+8,Cherry,Ceri,international_fruit,v2_new,needs_research,medium,Small red fruits; Plum
+9,Coconut,Kelapa,tropical_fruit,v2_new,needs_research,high,Often husked vs whole; not same as drinking coconut packshots
+10,Cucumber,Ketimun,vegetable,v1_existing,known_v1_freshness44,high,Zucchini; Bitter_Gourd
+11,Dragon_Fruit,Buah naga,tropical_fruit,v2_new,needs_research,high,Pitaya varieties
+12,Durian,Durian,tropical_fruit,v2_new,needs_research,high,Jackfruit husk texture
+13,Eggplant,Terong,vegetable,v2_new,needs_research,high,Bellpepper dark cultivars
+14,Garlic,Bawang putih,vegetable,v2_new,needs_research,medium,Onion; shallot not listed
+15,Grape,Anggur,international_fruit,v1_existing,known_v1_freshness44,high,Blueberry clusters at low res
+16,Guava,Jambu biji,tropical_fruit,v1_existing,known_v1_freshness44,high,Pear; Apple green cultivars
+17,Jackfruit,Nangka,tropical_fruit,v2_new,needs_research,high,Durian; Breadfruit (not in list)
+18,Jujube,Bidara,tropical_fruit,v1_existing,known_v1_freshness44,medium,Small red apple-like fruit
+19,Kaki,Kesemak,international_fruit,v1_existing,known_v1_freshness44,medium,Orange tomato-shaped cultivars
+20,Kiwi,Kiwi,international_fruit,v2_new,needs_research,medium,Avocado skin texture
+21,Lemon,Jeruk lemon,international_fruit,v2_new,needs_research,high,Lime; Orange
+22,Lettuce,Selada,vegetable,v2_new,needs_research,medium,Cabbage leafy varieties
+23,Lime,Jeruk nipis,tropical_fruit,v1_existing,known_v1_freshness44,high,Lemon
+24,Lychee,Leci,tropical_fruit,v2_new,needs_research,medium,Rambutan when peeled
+25,Mango,Mangga,tropical_fruit,v1_existing,known_v1_freshness44,high,Peach color; Papaya
+26,Mangosteen,Manggis,tropical_fruit,v2_new,needs_research,high,Plum purple round fruit
+27,Onion,Bawang bombay,vegetable,v2_new,needs_research,medium,Garlic bulbs; shallot
+28,Orange,Jeruk,international_fruit,v1_existing,known_v1_freshness44,high,Mandarin not split; Lemon/Lime
+29,Papaya,Pepaya,tropical_fruit,v1_existing,known_v1_freshness44,high,Mango flesh color
+30,Passion_Fruit,Markisa,tropical_fruit,v2_new,needs_research,medium,Small round tropical fruits
+31,Peach,Persik,international_fruit,v1_existing,known_v1_freshness44,high,Nectarine not split; Apple blush
+32,Pear,Pir,international_fruit,v1_existing,known_v1_freshness44,high,Apple shape
+33,Pineapple,Nanas,tropical_fruit,v2_new,needs_research,high,Cut vs whole presentation shift
+34,Plum,Plum,international_fruit,v2_new,needs_research,medium,Cherry; small apple
+35,Pomegranate,Delima,international_fruit,v1_existing,known_v1_freshness44,high,Apple red skin; onion cut patterns
+36,Potato,Kentang,vegetable,v1_existing,known_v1_freshness44,high,Sweet_Potato; onion
+37,Rambutan,Rambutan,tropical_fruit,v2_new,needs_research,high,Lychee; hairy vs smooth
+38,Raspberry,Frambos,international_fruit,v2_new,needs_research,low,Strawberry; blackberry not in list
+39,Salak,Salak,tropical_fruit,v2_new,needs_research,medium,Scaly skin unique; potato skin at blur
+40,Soursop,Sirsak,tropical_fruit,v2_new,needs_research,medium,Custard apple relatives not in list
+41,Spinach,Bayam,vegetable,v2_new,needs_research,medium,Lettuce leafy greens
+42,Starfruit,Belimbing,tropical_fruit,v2_new,needs_research,medium,Apple slice star pattern rare
+43,Strawberry,Stroberi,international_fruit,v1_existing,known_v1_freshness44,high,Raspberry; cherry tomatoes when small
+44,Sweet_Potato,Ubi jalar,vegetable,v2_new,needs_research,medium,Potato; Carrot orange flesh
+45,Tomato,Tomat,vegetable,v1_existing,known_v1_freshness44,high,Apple cherry types; Bellpepper red
+46,Watermelon,Semangka,tropical_fruit,v1_existing,known_v1_freshness44,high,Cantaloupe; Papaya cut
+47,Zucchini,Zucchini,vegetable,v2_new,needs_research,medium,Cucumber; Bitter_Gourd
+48,Avocado,Alpukat,tropical_fruit,v2_new,needs_research,high,Kiwi; unripe mango green
+49,Blueberry,Bluberi,international_fruit,v2_new,needs_research,medium,Grape dark clusters

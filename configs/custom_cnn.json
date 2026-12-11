@@ -1,0 +1,5 @@
+{
+  "model_name": "custom_cnn",
+  "learning_rate": 0.001,
+  "pretrained": false
+}

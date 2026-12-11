@@ -1,0 +1,788 @@
+{
+  "gate": "3-approved",
+  "dataset_root": "/home/kenji/Documents/Kuliah/Semester 5/Deep Learning/Deep Learning Project (Food Guard Ai)/data/raw/freshness44/Freshness44",
+  "produce_class_count": 21,
+  "freshness_class_count": 2,
+  "produce_classes": [
+    "Apple",
+    "Banana",
+    "Bellpepper",
+    "Bitter_Gourd",
+    "Carrot",
+    "Cucumber",
+    "Grape",
+    "Guava",
+    "Jujube",
+    "Kaki",
+    "Lime",
+    "Mango",
+    "Orange",
+    "Papaya",
+    "Peach",
+    "Pear",
+    "Pomegranate",
+    "Potato",
+    "Strawberry",
+    "Tomato",
+    "Watermelon"
+  ],
+  "produce_index_order": "ASCII ascending on canonical produce name",
+  "freshness_classes": [
+    "Fresh",
+    "Rotten"
+  ],
+  "freshness_index_order": "Fresh=0, Rotten=1",
+  "total_images_original": 53616,
+  "total_images_excluded": 4,
+  "total_images_eligible": 53612,
+  "folder_mappings": [
+    {
+      "original_folder": "Apple_Fresh",
+      "canonical_produce": "Apple",
+      "freshness": "Fresh",
+      "original_image_count": 3468,
+      "excluded_image_count": 0,
+      "eligible_image_count": 3468,
+      "produce_index": 0,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Apple_Rotten",
+      "canonical_produce": "Apple",
+      "freshness": "Rotten",
+      "original_image_count": 4263,
+      "excluded_image_count": 0,
+      "eligible_image_count": 4263,
+      "produce_index": 0,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Banana_Fresh",
+      "canonical_produce": "Banana",
+      "freshness": "Fresh",
+      "original_image_count": 3513,
+      "excluded_image_count": 0,
+      "eligible_image_count": 3513,
+      "produce_index": 1,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Banana_Rotten",
+      "canonical_produce": "Banana",
+      "freshness": "Rotten",
+      "original_image_count": 3605,
+      "excluded_image_count": 0,
+      "eligible_image_count": 3605,
+      "produce_index": 1,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Bellpepper_Fresh",
+      "canonical_produce": "Bellpepper",
+      "freshness": "Fresh",
+      "original_image_count": 1634,
+      "excluded_image_count": 0,
+      "eligible_image_count": 1634,
+      "produce_index": 2,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Bellpepper_Rotten",
+      "canonical_produce": "Bellpepper",
+      "freshness": "Rotten",
+      "original_image_count": 2108,
+      "excluded_image_count": 0,
+      "eligible_image_count": 2108,
+      "produce_index": 2,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Bitter_Gourd_Fresh",
+      "canonical_produce": "Bitter_Gourd",
+      "freshness": "Fresh",
+      "original_image_count": 327,
+      "excluded_image_count": 0,
+      "eligible_image_count": 327,
+      "produce_index": 3,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Bitter_Gourd_Rotten",
+      "canonical_produce": "Bitter_Gourd",
+      "freshness": "Rotten",
+      "original_image_count": 357,
+      "excluded_image_count": 0,
+      "eligible_image_count": 357,
+      "produce_index": 3,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Carrot_Fresh",
+      "canonical_produce": "Carrot",
+      "freshness": "Fresh",
+      "original_image_count": 605,
+      "excluded_image_count": 2,
+      "eligible_image_count": 603,
+      "produce_index": 4,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Carrot_Rotten",
+      "canonical_produce": "Carrot",
+      "freshness": "Rotten",
+      "original_image_count": 507,
+      "excluded_image_count": 0,
+      "eligible_image_count": 507,
+      "produce_index": 4,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Cucumber_Fresh",
+      "canonical_produce": "Cucumber",
+      "freshness": "Fresh",
+      "original_image_count": 833,
+      "excluded_image_count": 0,
+      "eligible_image_count": 833,
+      "produce_index": 5,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Cucumber_Rotten",
+      "canonical_produce": "Cucumber",
+      "freshness": "Rotten",
+      "original_image_count": 692,
+      "excluded_image_count": 0,
+      "eligible_image_count": 692,
+      "produce_index": 5,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Grape_Fresh",
+      "canonical_produce": "Grape",
+      "freshness": "Fresh",
+      "original_image_count": 227,
+      "excluded_image_count": 0,
+      "eligible_image_count": 227,
+      "produce_index": 6,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Grape_Rotten",
+      "canonical_produce": "Grape",
+      "freshness": "Rotten",
+      "original_image_count": 288,
+      "excluded_image_count": 0,
+      "eligible_image_count": 288,
+      "produce_index": 6,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Grapes_Fresh",
+      "canonical_produce": "Grape",
+      "freshness": "Fresh",
+      "original_image_count": 200,
+      "excluded_image_count": 0,
+      "eligible_image_count": 200,
+      "produce_index": 6,
+      "freshness_index": 0,
+      "mapping_rationale": "Gate 3: merge Grape and Grapes to canonical Grape"
+    },
+    {
+      "original_folder": "Grapes_Rotten",
+      "canonical_produce": "Grape",
+      "freshness": "Rotten",
+      "original_image_count": 200,
+      "excluded_image_count": 0,
+      "eligible_image_count": 200,
+      "produce_index": 6,
+      "freshness_index": 1,
+      "mapping_rationale": "Gate 3: merge Grape and Grapes to canonical Grape"
+    },
+    {
+      "original_folder": "Guava_Fresh",
+      "canonical_produce": "Guava",
+      "freshness": "Fresh",
+      "original_image_count": 1352,
+      "excluded_image_count": 0,
+      "eligible_image_count": 1352,
+      "produce_index": 7,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Guava_Rotten",
+      "canonical_produce": "Guava",
+      "freshness": "Rotten",
+      "original_image_count": 1329,
+      "excluded_image_count": 0,
+      "eligible_image_count": 1329,
+      "produce_index": 7,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Jujube_Fresh",
+      "canonical_produce": "Jujube",
+      "freshness": "Fresh",
+      "original_image_count": 200,
+      "excluded_image_count": 0,
+      "eligible_image_count": 200,
+      "produce_index": 8,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Jujube_Rotten",
+      "canonical_produce": "Jujube",
+      "freshness": "Rotten",
+      "original_image_count": 200,
+      "excluded_image_count": 0,
+      "eligible_image_count": 200,
+      "produce_index": 8,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Kaki_Fresh",
+      "canonical_produce": "Kaki",
+      "freshness": "Fresh",
+      "original_image_count": 545,
+      "excluded_image_count": 0,
+      "eligible_image_count": 545,
+      "produce_index": 9,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Kaki_Rotten",
+      "canonical_produce": "Kaki",
+      "freshness": "Rotten",
+      "original_image_count": 340,
+      "excluded_image_count": 0,
+      "eligible_image_count": 340,
+      "produce_index": 9,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Lime_Fresh",
+      "canonical_produce": "Lime",
+      "freshness": "Fresh",
+      "original_image_count": 1094,
+      "excluded_image_count": 0,
+      "eligible_image_count": 1094,
+      "produce_index": 10,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Lime_Rotten",
+      "canonical_produce": "Lime",
+      "freshness": "Rotten",
+      "original_image_count": 1085,
+      "excluded_image_count": 0,
+      "eligible_image_count": 1085,
+      "produce_index": 10,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Mango_Fresh",
+      "canonical_produce": "Mango",
+      "freshness": "Fresh",
+      "original_image_count": 389,
+      "excluded_image_count": 0,
+      "eligible_image_count": 389,
+      "produce_index": 11,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Mango_Rotten",
+      "canonical_produce": "Mango",
+      "freshness": "Rotten",
+      "original_image_count": 593,
+      "excluded_image_count": 0,
+      "eligible_image_count": 593,
+      "produce_index": 11,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Orange_Fresh",
+      "canonical_produce": "Orange",
+      "freshness": "Fresh",
+      "original_image_count": 3164,
+      "excluded_image_count": 0,
+      "eligible_image_count": 3164,
+      "produce_index": 12,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Orange_Rotten",
+      "canonical_produce": "Orange",
+      "freshness": "Rotten",
+      "original_image_count": 3443,
+      "excluded_image_count": 0,
+      "eligible_image_count": 3443,
+      "produce_index": 12,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Papaya_Fresh",
+      "canonical_produce": "Papaya",
+      "freshness": "Fresh",
+      "original_image_count": 130,
+      "excluded_image_count": 0,
+      "eligible_image_count": 130,
+      "produce_index": 13,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Papaya_Rotten",
+      "canonical_produce": "Papaya",
+      "freshness": "Rotten",
+      "original_image_count": 413,
+      "excluded_image_count": 0,
+      "eligible_image_count": 413,
+      "produce_index": 13,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Peach_Fresh",
+      "canonical_produce": "Peach",
+      "freshness": "Fresh",
+      "original_image_count": 425,
+      "excluded_image_count": 0,
+      "eligible_image_count": 425,
+      "produce_index": 14,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Peach_Rotten",
+      "canonical_produce": "Peach",
+      "freshness": "Rotten",
+      "original_image_count": 584,
+      "excluded_image_count": 0,
+      "eligible_image_count": 584,
+      "produce_index": 14,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Pear_Fresh",
+      "canonical_produce": "Pear",
+      "freshness": "Fresh",
+      "original_image_count": 504,
+      "excluded_image_count": 0,
+      "eligible_image_count": 504,
+      "produce_index": 15,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Pear_Rotten",
+      "canonical_produce": "Pear",
+      "freshness": "Rotten",
+      "original_image_count": 100,
+      "excluded_image_count": 0,
+      "eligible_image_count": 100,
+      "produce_index": 15,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Pomegranate_Fresh",
+      "canonical_produce": "Pomegranate",
+      "freshness": "Fresh",
+      "original_image_count": 6140,
+      "excluded_image_count": 0,
+      "eligible_image_count": 6140,
+      "produce_index": 16,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Pomegranate_Rotten",
+      "canonical_produce": "Pomegranate",
+      "freshness": "Rotten",
+      "original_image_count": 1387,
+      "excluded_image_count": 0,
+      "eligible_image_count": 1387,
+      "produce_index": 16,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Potato_Fresh",
+      "canonical_produce": "Potato",
+      "freshness": "Fresh",
+      "original_image_count": 602,
+      "excluded_image_count": 0,
+      "eligible_image_count": 602,
+      "produce_index": 17,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Potato_Rotten",
+      "canonical_produce": "Potato",
+      "freshness": "Rotten",
+      "original_image_count": 562,
+      "excluded_image_count": 0,
+      "eligible_image_count": 562,
+      "produce_index": 17,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Strawberry_Fresh",
+      "canonical_produce": "Strawberry",
+      "freshness": "Fresh",
+      "original_image_count": 803,
+      "excluded_image_count": 0,
+      "eligible_image_count": 803,
+      "produce_index": 18,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Strawberry_Rotten",
+      "canonical_produce": "Strawberry",
+      "freshness": "Rotten",
+      "original_image_count": 795,
+      "excluded_image_count": 0,
+      "eligible_image_count": 795,
+      "produce_index": 18,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Tomato_Fresh",
+      "canonical_produce": "Tomato",
+      "freshness": "Fresh",
+      "original_image_count": 1905,
+      "excluded_image_count": 0,
+      "eligible_image_count": 1905,
+      "produce_index": 19,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Tomato_Rotten",
+      "canonical_produce": "Tomato",
+      "freshness": "Rotten",
+      "original_image_count": 2504,
+      "excluded_image_count": 0,
+      "eligible_image_count": 2504,
+      "produce_index": 19,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Watermelon_Fresh",
+      "canonical_produce": "Watermelon",
+      "freshness": "Fresh",
+      "original_image_count": 51,
+      "excluded_image_count": 0,
+      "eligible_image_count": 51,
+      "produce_index": 20,
+      "freshness_index": 0,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    },
+    {
+      "original_folder": "Watermelon_Rotten",
+      "canonical_produce": "Watermelon",
+      "freshness": "Rotten",
+      "original_image_count": 150,
+      "excluded_image_count": 0,
+      "eligible_image_count": 150,
+      "produce_index": 20,
+      "freshness_index": 1,
+      "mapping_rationale": "Identity mapping from folder prefix"
+    }
+  ],
+  "produce_totals_eligible": {
+    "Apple": 7731,
+    "Banana": 7118,
+    "Bellpepper": 3742,
+    "Bitter_Gourd": 684,
+    "Carrot": 1110,
+    "Cucumber": 1525,
+    "Grape": 915,
+    "Guava": 2681,
+    "Jujube": 400,
+    "Kaki": 885,
+    "Lime": 2179,
+    "Mango": 982,
+    "Orange": 6607,
+    "Papaya": 543,
+    "Peach": 1009,
+    "Pear": 604,
+    "Pomegranate": 7527,
+    "Potato": 1164,
+    "Strawberry": 1598,
+    "Tomato": 4409,
+    "Watermelon": 201
+  },
+  "freshness_totals_eligible": {
+    "Fresh": 28109,
+    "Rotten": 25505
+  },
+  "exact_duplicate_scan_after_exclusions": {
+    "audit_multi_image_sha256_groups": 2,
+    "audit_extra_images": 2,
+    "all_audit_groups_in_exclusion_list": true,
+    "expected_eligible_multi_image_sha256_groups": 0
+  },
+  "basename_analysis": {
+    "shared_basename_count": 1864,
+    "paths_involved": 6847,
+    "shared_with_parenthesis_number": 17,
+    "cross_folder_groups_with_identical_sha256": 0,
+    "groups_within_single_folder_only": 0
+  },
+  "basename_samples": [
+    {
+      "basename": "image3.jpg",
+      "path_count": 15,
+      "folder_count": 15,
+      "sample_paths": [
+        "Freshness44/Peach_Fresh/Image3.jpg",
+        "Freshness44/Pear_Rotten/Image3.jpg",
+        "Freshness44/Bellpepper_Fresh/Image3.jpg",
+        "Freshness44/Cucumber_Fresh/Image3.jpg"
+      ],
+      "unique_sha256_in_first_8": 8
+    },
+    {
+      "basename": "image11.jpg",
+      "path_count": 14,
+      "folder_count": 14,
+      "sample_paths": [
+        "Freshness44/Peach_Fresh/Image11.jpg",
+        "Freshness44/Pear_Rotten/Image11.jpg",
+        "Freshness44/Bellpepper_Fresh/Image11.jpg",
+        "Freshness44/Cucumber_Fresh/Image11.jpg"
+      ],
+      "unique_sha256_in_first_8": 8
+    },
+    {
+      "basename": "image57.jpg",
+      "path_count": 14,
+      "folder_count": 14,
+      "sample_paths": [
+        "Freshness44/Peach_Fresh/Image57.jpg",
+        "Freshness44/Pear_Rotten/Image57.jpg",
+        "Freshness44/Bellpepper_Fresh/Image57.jpg",
+        "Freshness44/Cucumber_Fresh/Image57.jpg"
+      ],
+      "unique_sha256_in_first_8": 8
+    },
+    {
+      "basename": "image73.jpg",
+      "path_count": 14,
+      "folder_count": 14,
+      "sample_paths": [
+        "Freshness44/Peach_Fresh/Image73.jpg",
+        "Freshness44/Pear_Rotten/Image73.jpg",
+        "Freshness44/Bellpepper_Fresh/Image73.jpg",
+        "Freshness44/Cucumber_Fresh/Image73.jpg"
+      ],
+      "unique_sha256_in_first_8": 8
+    },
+    {
+      "basename": "image31.jpg",
+      "path_count": 14,
+      "folder_count": 14,
+      "sample_paths": [
+        "Freshness44/Peach_Fresh/Image31.jpg",
+        "Freshness44/Pear_Rotten/Image31.jpg",
+        "Freshness44/Bellpepper_Fresh/Image31.jpg",
+        "Freshness44/Cucumber_Fresh/Image31.jpg"
+      ],
+      "unique_sha256_in_first_8": 8
+    }
+  ],
+  "cross_folder_basename_examples": [
+    {
+      "basename": "image159.jpg",
+      "folders": [
+        "Banana_Fresh",
+        "Bellpepper_Rotten",
+        "Cucumber_Fresh",
+        "Cucumber_Rotten",
+        "Grape_Fresh",
+        "Kaki_Fresh"
+      ],
+      "path_count": 12,
+      "sha256_unique_in_cap12": 12
+    },
+    {
+      "basename": "image11.jpg",
+      "folders": [
+        "Banana_Fresh",
+        "Bellpepper_Fresh",
+        "Bellpepper_Rotten",
+        "Cucumber_Fresh",
+        "Cucumber_Rotten",
+        "Grape_Fresh"
+      ],
+      "path_count": 14,
+      "sha256_unique_in_cap12": 12
+    },
+    {
+      "basename": "image213.jpg",
+      "folders": [
+        "Banana_Fresh",
+        "Bellpepper_Rotten",
+        "Cucumber_Fresh",
+        "Cucumber_Rotten",
+        "Grape_Fresh",
+        "Kaki_Fresh"
+      ],
+      "path_count": 12,
+      "sha256_unique_in_cap12": 12
+    },
+    {
+      "basename": "image225.jpg",
+      "folders": [
+        "Banana_Fresh",
+        "Bellpepper_Rotten",
+        "Cucumber_Fresh",
+        "Cucumber_Rotten",
+        "Grape_Fresh",
+        "Kaki_Fresh"
+      ],
+      "path_count": 12,
+      "sha256_unique_in_cap12": 12
+    },
+    {
+      "basename": "image483.jpg",
+      "folders": [
+        "Bellpepper_Rotten",
+        "Kaki_Fresh",
+        "Peach_Fresh",
+        "Pear_Fresh",
+        "Tomato_Fresh",
+        "Tomato_Rotten"
+      ],
+      "path_count": 7,
+      "sha256_unique_in_cap12": 7
+    },
+    {
+      "basename": "image953.jpg",
+      "folders": [
+        "Banana_Rotten",
+        "Kaki_Fresh",
+        "Peach_Fresh",
+        "Pear_Fresh"
+      ],
+      "path_count": 4,
+      "sha256_unique_in_cap12": 4
+    },
+    {
+      "basename": "image207.jpg",
+      "folders": [
+        "Banana_Fresh",
+        "Bellpepper_Rotten",
+        "Cucumber_Fresh",
+        "Cucumber_Rotten",
+        "Grape_Fresh",
+        "Kaki_Fresh"
+      ],
+      "path_count": 11,
+      "sha256_unique_in_cap12": 11
+    },
+    {
+      "basename": "image577.jpg",
+      "folders": [
+        "Banana_Rotten",
+        "Kaki_Fresh",
+        "Peach_Fresh",
+        "Pear_Fresh",
+        "Tomato_Fresh",
+        "Tomato_Rotten"
+      ],
+      "path_count": 6,
+      "sha256_unique_in_cap12": 6
+    }
+  ],
+  "phash_analysis": {
+    "available": true,
+    "collision_group_count": 4164,
+    "max_bucket_size": 479,
+    "median_bucket_size": 2.0,
+    "representative_buckets": [
+      {
+        "label": "small_n2",
+        "phash": "801d167a7b357656",
+        "bucket_size": 2,
+        "top_folders": [
+          [
+            "Apple_Rotten",
+            2
+          ]
+        ],
+        "unique_sha256_in_sample": 2,
+        "sample_paths": [
+          "Freshness44/Apple_Rotten/rottenApple (328)1.jpg",
+          "Freshness44/Apple_Rotten/translation_Screen Shot 2018-06-07 at 2.20.29 PM.jpg"
+        ]
+      },
+      {
+        "label": "medium_n10",
+        "phash": "8bd0f42f4bd0237a",
+        "bucket_size": 10,
+        "top_folders": [
+          [
+            "Tomato_Rotten",
+            10
+          ]
+        ],
+        "unique_sha256_in_sample": 10,
+        "sample_paths": [
+          "Freshness44/Tomato_Rotten/Image711.jpg",
+          "Freshness44/Tomato_Rotten/Image699.jpg",
+          "Freshness44/Tomato_Rotten/Image705.jpg"
+        ]
+      },
+      {
+        "label": "large_max",
+        "phash": "b133ce6799cc6498",
+        "bucket_size": 479,
+        "top_folders": [
+          [
+            "Pear_Fresh",
+            479
+          ]
+        ],
+        "unique_sha256_in_sample": 20,
+        "sample_paths": [
+          "Freshness44/Pear_Fresh/Image159.jpg",
+          "Freshness44/Pear_Fresh/Image693.jpg",
+          "Freshness44/Pear_Fresh/Image213.jpg"
+        ]
+      }
+    ]
+  }
+}

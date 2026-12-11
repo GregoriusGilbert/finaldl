@@ -1,126 +1,125 @@
 # FoodGuard AI
 
-FoodGuard AI is a BINUS University Deep Learning final project. The product goal is a web application that looks at a produce photo and estimates what the item is and whether it looks fresh or spoiled.
+FoodGuard AI is a BINUS University Deep Learning (COMP6826001) project. A Streamlit web app classifies **produce type** (21 classes) and **freshness** (Fresh / Rotten) from a single photo using a multi-task PyTorch model trained on the [Freshness44](https://www.kaggle.com/datasets/siavash93/freshness44) dataset.
 
-This repository is the initial documentation baseline. It does not yet contain the application source, training code, dataset, or model weights.
+Predictions are **decision support only** — they do not certify food safety.
 
-## Problem statement
+## Features
 
-People who buy or sell fruit often judge freshness by eye. That judgment changes from person to person and from photo to photo. The project studies whether a convolutional neural network can give a consistent visual estimate of produce category and freshness.
+- Upload JPG, JPEG, or PNG (validated size and decode).
+- Multi-task inference: produce category, freshness, and confidence scores.
+- Top-3 produce predictions (EfficientNet-B0 application model).
+- Shared preprocessing: RGB decode, letterbox pad, 224×224, ImageNet normalization.
+- Three trained backbones for comparison: Custom CNN, ResNet18, EfficientNet-B0.
 
-The result is decision support only. A prediction does not certify that food is safe to eat.
+## Architecture
 
-## Objectives
+- **Backbone:** Custom CNN, ResNet18, or EfficientNet-B0 (ImageNet-pretrained for transfer models).
+- **Heads:** Two linear heads on shared features — 21 produce logits, 2 freshness logits.
+- **Loss:** Weighted multi-task cross-entropy during training.
+- **Application model:** EfficientNet-B0 (`outputs/experiments/efficientnet_b0/best.pt`).
 
-1. Acquire and audit the Freshness44 dataset before fixing the label set.
-2. Train and compare a custom CNN, ResNet18, and EfficientNet-B0.
-3. Evaluate each classification task with standard classification metrics.
-4. Serve the selected model from a Streamlit application.
-
-## Proposed solution
-
-A user uploads one image. The application preprocesses it and runs a PyTorch model. The intended outputs are a produce category, a freshness condition, and a confidence for each prediction.
-
-Whether those two outputs should be two heads on a shared backbone depends on the audited Freshness44 labels. The local archive uses combined folder names such as `Apple_Fresh`, which can be split into two labels, but the archive is not yet a complete readable zip. The label scheme is therefore still a proposal.
-
-## Main features
-
-Planned:
-
-- Upload a JPG, JPEG, or PNG image.
-- Predict produce category and freshness.
-- Show confidence scores with the uploaded image.
-- Reject files that cannot be decoded.
-- Compare the three candidate models before choosing one for the app.
-
-Verified on the local working copy, and not included in this commit:
-
-- A Streamlit page is running at http://127.0.0.1:8501.
-- The upload control accepts JPG, JPEG, and PNG, with a 10 MB limit.
-- The page shows two prediction areas, confidence bars, and a food-safety disclaimer.
-- The local model code defines a custom CNN, ResNet18, and EfficientNet-B0.
-- No Freshness44 checkpoint has been trained, and no test metrics exist.
+See [docs/MODEL_ARCHITECTURE.md](docs/MODEL_ARCHITECTURE.md) and [docs/TRAINING_PIPELINE.md](docs/TRAINING_PIPELINE.md).
 
 ## Dataset
 
-The planned dataset is [Freshness44](https://www.kaggle.com/datasets/siavash93/freshness44) (`siavash93/freshness44`).
+- **Source:** Freshness44 (`siavash93/freshness44`).
+- **Eligible images:** 53,612 (4 paths excluded per Gate 3).
+- **Splits:** 70 / 15 / 15, seed **42** — manifests under `data/splits/freshness44/`.
+- **Labels:** 21 produce classes, 2 freshness classes — see `reports/dataset_preparation/label_mapping.json`.
 
-A local download is present, but Python and `unzip` cannot open it because the zip central directory is missing. Folder names seen in the readable file headers are recorded in [docs/DATASET.md](docs/DATASET.md). Image counts are not reported, because they are not established.
+Setup and download instructions: [data/README.md](data/README.md). Audit: `reports/dataset_audit/freshness44_audit.md`.
 
-## Proposed models
+## Requirements
 
-| Model | Role |
-|---|---|
-| Custom CNN | Baseline trained from scratch |
-| ResNet18 | ImageNet transfer learning |
-| EfficientNet-B0 | ImageNet transfer learning |
+- Python **3.12** (see `.python-version`)
+- CUDA optional (training and inference use GPU when available)
+- Dependencies: [requirements.txt](requirements.txt) — PyTorch, torchvision, Streamlit, Pillow, OpenCV, scikit-learn, etc.
 
-Framework: PyTorch. Language: Python 3.12.
+## Installation
 
-## Technology stack
-
-| Area | Choice |
-|---|---|
-| Language | Python 3.12 |
-| Deep learning | PyTorch, torchvision |
-| Images | Pillow, OpenCV |
-| Tables and plots | NumPy, Pandas, Matplotlib, Seaborn, scikit-learn |
-| Application | Streamlit |
-| Source control | GitHub |
-
-The local virtual environment used for inspection is Python 3.12.16 with the CPU build of PyTorch 2.15. That environment is not part of this repository.
-
-## Project structure
-
-Published in this documentation baseline:
-
-```text
-README.md
-.gitignore
-docs/PRD.md
-docs/REQUIREMENTS.md
-docs/PROJECT_OVERVIEW.md
-docs/DATASET.md
-docs/METHODOLOGY.md
-docs/ARCHITECTURE.md
-docs/PROJECT_PLAN.md
-docs/TEAM_CONTRIBUTIONS.md
+```bash
+cd "Deep Learning Project (Food Guard Ai)"
+python3.12 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
-The local working copy also contains application and experiment files. Those files are intentionally absent from this commit.
+Place Freshness44 under `data/raw/freshness44/` per [data/README.md](data/README.md). Train/val/test CSVs are expected at `data/splits/freshness44/` for training and evaluation scripts.
 
-## Setup
+## Model checkpoints
 
-Cloning this commit installs nothing, because the package source is not published yet.
+Checkpoints are **not** committed (see `.gitignore`). After Phase 13 training, place or keep:
 
-On the inspected machine, the local environment was created with Python 3.12 and the dependencies declared in the local `requirements.txt`: PyTorch, torchvision, Streamlit 1.33 or newer, Pillow, OpenCV, NumPy, Pandas, Matplotlib, Seaborn, scikit-learn, and tqdm. Do not commit that virtual environment.
+| Model | Path |
+|--------|------|
+| Custom CNN | `outputs/experiments/custom_cnn/best.pt` |
+| ResNet18 | `outputs/experiments/resnet18/best.pt` |
+| EfficientNet-B0 (app) | `outputs/experiments/efficientnet_b0/best.pt` |
 
-## How to run the Streamlit application
+Format: checkpoint **v2** (`foodguard.checkpoints`) with produce/freshness class lists and ImageNet norm metadata.
 
-The running local app was started from the working copy with:
+## Run the application
+
+From the project root with `.venv` active:
 
 ```bash
 streamlit run app/streamlit_app.py
 ```
 
-It is available at http://127.0.0.1:8501. The configured upload limit is 10 MB. Cloning this documentation commit does not recreate that application.
+Default checkpoint: EfficientNet-B0. Override via the sidebar path if needed.
 
-## Current status
+## Training and evaluation
 
-- Documentation baseline: this commit.
-- Dataset audit: not complete. The local Freshness44 file is not a valid zip yet.
-- Training and evaluation: not started on Freshness44. No metrics are available.
-- Application: a local prototype is running. Its coded class list is an eight-fruit proposal and has not been aligned with the observed Freshness44 folders.
-- Repository owner: [GregoriusGilbert/finaldl](https://github.com/GregoriusGilbert/finaldl). Individual team assignments are not recorded yet.
-- License: not selected.
+Training (manifest-based, one model at a time):
 
-## Further reading
+```bash
+.venv/bin/python -m foodguard.train --model efficientnet_b0 --output-dir outputs/experiments
+```
 
-- [Product requirements](docs/PRD.md)
-- [Requirements catalogue](docs/REQUIREMENTS.md)
-- [Project overview](docs/PROJECT_OVERVIEW.md)
-- [Dataset](docs/DATASET.md)
-- [Methodology](docs/METHODOLOGY.md)
-- [Architecture](docs/ARCHITECTURE.md)
-- [Project plan](docs/PROJECT_PLAN.md)
-- [Team contributions](docs/TEAM_CONTRIBUTIONS.md)
+Sequential all models (local script): `scripts/run_phase13_training.sh`.
+
+Test-set evaluation (Phase 14A, no retrain):
+
+```bash
+.venv/bin/python scripts/run_phase14a_test_evaluation.py
+```
+
+**Reported test mean macro F1 (8,040 test images):** Custom CNN 0.9414, ResNet18 0.9941, EfficientNet-B0 **0.9953**. Details: `reports/experiments/phase14a_test_evaluation.md`.
+
+## Tests
+
+```bash
+.venv/bin/python -m unittest discover -s tests -v
+```
+
+Includes preprocessing, metrics, manifest dataset, app inference (with real checkpoint when present), and training-pipeline smoke tests.
+
+## Project layout
+
+```text
+app/streamlit_app.py          # Streamlit UI
+foodguard/                    # Training, eval, inference, preprocessing
+configs/                      # Per-model training JSON
+data/                         # Raw data and split manifests (gitignored)
+outputs/experiments/          # Checkpoints and run logs (gitignored)
+reports/                      # Audits, experiments, QA
+tests/                        # Unit and integration tests
+docs/                         # Design and pipeline documentation
+```
+
+## Status and documentation
+
+- Development snapshot: [docs/DEVELOPMENT_STATUS.md](docs/DEVELOPMENT_STATUS.md)
+- Phase 15A QA: `reports/qa/phase15a_final_qa_report.md`
+- Legacy prototype helpers (`foodguard.data`, `FRUIT_CLASSES` in config) remain for folder-based demos; **Freshness44 experiments use manifest splits and `produce_labels`.**
+
+## Known limitations
+
+- pHash cross-split overlap risk documented in dataset preparation (Phase 11).
+- `label_mapping.json` and some audit JSON files contain machine-absolute `dataset_root` paths; manifests use relative `image_path` from project root.
+- Browser UI was not fully exercised in automated QA; server startup and inference paths are covered by tests and CLI smoke checks.
+
+## License
+
+Course project — dataset license CC-BY-SA-4.0 per Kaggle metadata. Repository license not finalized.

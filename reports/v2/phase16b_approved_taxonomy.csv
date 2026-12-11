@@ -1,0 +1,51 @@
+v2_index,canonical_english_name,indonesian_name,category,v1_status,v1_source_name,aliases,biological_scope,unresolved_ambiguity,naming_status
+0,Apple,Apel,international_fruit,v1_existing,Apple,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+1,Banana,Pisang,tropical_fruit,v1_existing,Banana,,Unchanged from Phase 16A class meaning,Plantain is not a separate class.,approved_naming_revision
+2,Bell Pepper,Paprika,vegetable,v1_existing,Bellpepper,Bellpepper; Paprika,Unchanged from Phase 16A class meaning,Sweet pepper. Not chili pepper.,approved_naming_revision
+3,Bitter Gourd,Pare,vegetable,v1_existing,Bitter_Gourd,Bitter_Gourd; Pare,Unchanged from Phase 16A class meaning,Underscores replaced with spaces. Class meaning unchanged.,approved_naming_revision
+4,Broccoli,Broccoli,vegetable,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+5,Cabbage,Kol,vegetable,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+6,Carrot,Wortel,vegetable,v1_existing,Carrot,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+7,Cantaloupe,Melon jingga,international_fruit,v2_new,,Melon; not honeydew; not Piel de Sapo,Cucumis melo var. cantalupensis,English name unchanged. Indonesian display name changed from Melon to Melon jingga so it is not confused with honeydew or Piel de Sapo.,approved_naming_revision
+8,Cherry,Ceri,international_fruit,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+9,Coconut,Kelapa,tropical_fruit,v2_new,,Cocos; Kelapa,Unchanged from Phase 16A class meaning,,approved_naming_revision
+10,Cucumber,Ketimun,vegetable,v1_existing,Cucumber,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+11,Dragon Fruit,Buah naga,tropical_fruit,v2_new,,Dragon_Fruit; Pitaya; Pitahaya,Hylocereus / Selenicereus pitaya,"One class for pitaya. Red, white, and yellow flesh are not split. Fruits-360 only names Pitahaya Red.",approved_naming_revision
+12,Durian,Durian,tropical_fruit,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+13,Eggplant,Terong,vegetable,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+14,Garlic,Bawang putih,vegetable,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+15,Grape,Anggur,international_fruit,v1_existing,Grape,,Unchanged from Phase 16A class meaning,V1 already merged Grapes into Grape.,approved_naming_revision
+16,Guava,Jambu biji,tropical_fruit,v1_existing,Guava,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+17,Jackfruit,Nangka,tropical_fruit,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+18,Jujube,Bidara,tropical_fruit,v1_existing,Jujube,Bidara; Ziziphus; not date fruit; not Phoenix dactylifera,"Ziziphus (bidara), not date fruit",Ziziphus / bidara. Fruits-360 class Dates is a different species and must not be imported into this class.,approved_naming_revision
+19,Persimmon,Kesemak,international_fruit,v1_existing,Kaki,Kaki; Kesemak,Diospyros kaki,"Renamed from dataset label Kaki. Diospyros kaki, not a foot and not a date.",approved_naming_revision
+20,Kiwi,Kiwi,international_fruit,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+21,Lemon,Jeruk lemon,international_fruit,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+22,Lettuce,Selada,vegetable,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+23,Lime,Jeruk nipis,tropical_fruit,v1_existing,Lime,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+24,Lychee,Leci,tropical_fruit,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+25,Mango,Mangga,tropical_fruit,v1_existing,Mango,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+26,Mangosteen,Manggis,tropical_fruit,v2_new,,Mangostan; Manggis,Unchanged from Phase 16A class meaning,,approved_naming_revision
+27,Onion,Bawang bombay,vegetable,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+28,Orange,Jeruk,international_fruit,v1_existing,Orange,,Unchanged from Phase 16A class meaning,V1 does not split mandarin or tangerine. Meaning unchanged.,approved_naming_revision
+29,Papaya,Pepaya,tropical_fruit,v1_existing,Papaya,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+30,Passion Fruit,Markisa,tropical_fruit,v2_new,,Passion_Fruit; Markisa,Unchanged from Phase 16A class meaning,Underscores replaced with spaces. Class meaning unchanged.,approved_naming_revision
+31,Peach,Persik,international_fruit,v1_existing,Peach,,Unchanged from Phase 16A class meaning,Nectarine is not a separate class.,approved_naming_revision
+32,Pear,Pir,international_fruit,v1_existing,Pear,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+33,Pineapple,Nanas,tropical_fruit,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+34,Plum,Plum,international_fruit,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+35,Pomegranate,Delima,international_fruit,v1_existing,Pomegranate,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+36,Potato,Kentang,vegetable,v1_existing,Potato,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+37,Rambutan,Rambutan,tropical_fruit,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+38,Raspberry,Frambos,international_fruit,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+39,Salak,Salak,tropical_fruit,v2_new,,Snake fruit,Unchanged from Phase 16A class meaning,,approved_naming_revision
+40,Soursop,Sirsak,tropical_fruit,v2_new,,Sirsak; Annona muricata,Unchanged from Phase 16A class meaning,,approved_naming_revision
+41,Spinach,Bayam,vegetable,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+42,Starfruit,Belimbing,tropical_fruit,v2_new,,Carambola; Belimbing,Unchanged from Phase 16A class meaning,,approved_naming_revision
+43,Strawberry,Stroberi,international_fruit,v1_existing,Strawberry,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+44,Sweet Potato,Ubi jalar,vegetable,v2_new,,Sweet_Potato; Ubi jalar,Unchanged from Phase 16A class meaning,Underscores replaced with spaces. Class meaning unchanged.,approved_naming_revision
+45,Tomato,Tomat,vegetable,v1_existing,Tomato,,Unchanged from Phase 16A class meaning,"Kept as a culinary vegetable, as in V1. Botanical fruit status is unchanged.",approved_naming_revision
+46,Watermelon,Semangka,tropical_fruit,v1_existing,Watermelon,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+47,Zucchini,Zucchini,vegetable,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+48,Avocado,Alpukat,tropical_fruit,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision
+49,Blueberry,Bluberi,international_fruit,v2_new,,,Unchanged from Phase 16A class meaning,,approved_naming_revision

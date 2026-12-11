@@ -1,0 +1,4 @@
+canonical_label,pilot_cap,candidate_count,copied_or_downloaded_count,accepted_count,rejected_count,exact_duplicate_count,near_duplicate_flagged_count,license_blocked_count,min_width,min_height,max_width,max_height,formats,freshness_distribution,source_distribution,acquisition_status
+Apple,100,7731,107,100,0,0,7,0,256,256,256,256,JPEG,fresh:54;rotten:46,freshness44,accepted_at_cap
+Dragon Fruit,100,2127,267,100,0,7,1,0,800,800,800,800,JPEG,null:100,mendeley-dragonfruit-2jpzbx8tm6,accepted_at_cap_immature_only
+Jackfruit,100,149,149,100,0,0,0,0,1506,1506,4000,4000,JPEG,null:100,kaggle-jackfruit-shapes-set1,accepted_at_cap_from_zip_prefix

@@ -1,0 +1,233 @@
+{
+  "basename_stats": {
+    "shared_basename_count": 1864,
+    "paths_involved": 6847,
+    "shared_with_parenthesis_number": 17,
+    "cross_folder_groups_with_identical_sha256": 0,
+    "groups_within_single_folder_only": 0
+  },
+  "basename_samples": [
+    {
+      "basename": "image3.jpg",
+      "path_count": 15,
+      "folder_count": 15,
+      "sample_paths": [
+        "Freshness44/Peach_Fresh/Image3.jpg",
+        "Freshness44/Pear_Rotten/Image3.jpg",
+        "Freshness44/Bellpepper_Fresh/Image3.jpg",
+        "Freshness44/Cucumber_Fresh/Image3.jpg"
+      ],
+      "unique_sha256_in_first_8": 8
+    },
+    {
+      "basename": "image11.jpg",
+      "path_count": 14,
+      "folder_count": 14,
+      "sample_paths": [
+        "Freshness44/Peach_Fresh/Image11.jpg",
+        "Freshness44/Pear_Rotten/Image11.jpg",
+        "Freshness44/Bellpepper_Fresh/Image11.jpg",
+        "Freshness44/Cucumber_Fresh/Image11.jpg"
+      ],
+      "unique_sha256_in_first_8": 8
+    },
+    {
+      "basename": "image57.jpg",
+      "path_count": 14,
+      "folder_count": 14,
+      "sample_paths": [
+        "Freshness44/Peach_Fresh/Image57.jpg",
+        "Freshness44/Pear_Rotten/Image57.jpg",
+        "Freshness44/Bellpepper_Fresh/Image57.jpg",
+        "Freshness44/Cucumber_Fresh/Image57.jpg"
+      ],
+      "unique_sha256_in_first_8": 8
+    },
+    {
+      "basename": "image73.jpg",
+      "path_count": 14,
+      "folder_count": 14,
+      "sample_paths": [
+        "Freshness44/Peach_Fresh/Image73.jpg",
+        "Freshness44/Pear_Rotten/Image73.jpg",
+        "Freshness44/Bellpepper_Fresh/Image73.jpg",
+        "Freshness44/Cucumber_Fresh/Image73.jpg"
+      ],
+      "unique_sha256_in_first_8": 8
+    },
+    {
+      "basename": "image31.jpg",
+      "path_count": 14,
+      "folder_count": 14,
+      "sample_paths": [
+        "Freshness44/Peach_Fresh/Image31.jpg",
+        "Freshness44/Pear_Rotten/Image31.jpg",
+        "Freshness44/Bellpepper_Fresh/Image31.jpg",
+        "Freshness44/Cucumber_Fresh/Image31.jpg"
+      ],
+      "unique_sha256_in_first_8": 8
+    }
+  ],
+  "cross_folder_basename_examples": [
+    {
+      "basename": "image159.jpg",
+      "folders": [
+        "Banana_Fresh",
+        "Bellpepper_Rotten",
+        "Cucumber_Fresh",
+        "Cucumber_Rotten",
+        "Grape_Fresh",
+        "Kaki_Fresh"
+      ],
+      "path_count": 12,
+      "sha256_unique_in_cap12": 12
+    },
+    {
+      "basename": "image11.jpg",
+      "folders": [
+        "Banana_Fresh",
+        "Bellpepper_Fresh",
+        "Bellpepper_Rotten",
+        "Cucumber_Fresh",
+        "Cucumber_Rotten",
+        "Grape_Fresh"
+      ],
+      "path_count": 14,
+      "sha256_unique_in_cap12": 12
+    },
+    {
+      "basename": "image213.jpg",
+      "folders": [
+        "Banana_Fresh",
+        "Bellpepper_Rotten",
+        "Cucumber_Fresh",
+        "Cucumber_Rotten",
+        "Grape_Fresh",
+        "Kaki_Fresh"
+      ],
+      "path_count": 12,
+      "sha256_unique_in_cap12": 12
+    },
+    {
+      "basename": "image225.jpg",
+      "folders": [
+        "Banana_Fresh",
+        "Bellpepper_Rotten",
+        "Cucumber_Fresh",
+        "Cucumber_Rotten",
+        "Grape_Fresh",
+        "Kaki_Fresh"
+      ],
+      "path_count": 12,
+      "sha256_unique_in_cap12": 12
+    },
+    {
+      "basename": "image483.jpg",
+      "folders": [
+        "Bellpepper_Rotten",
+        "Kaki_Fresh",
+        "Peach_Fresh",
+        "Pear_Fresh",
+        "Tomato_Fresh",
+        "Tomato_Rotten"
+      ],
+      "path_count": 7,
+      "sha256_unique_in_cap12": 7
+    },
+    {
+      "basename": "image953.jpg",
+      "folders": [
+        "Banana_Rotten",
+        "Kaki_Fresh",
+        "Peach_Fresh",
+        "Pear_Fresh"
+      ],
+      "path_count": 4,
+      "sha256_unique_in_cap12": 4
+    },
+    {
+      "basename": "image207.jpg",
+      "folders": [
+        "Banana_Fresh",
+        "Bellpepper_Rotten",
+        "Cucumber_Fresh",
+        "Cucumber_Rotten",
+        "Grape_Fresh",
+        "Kaki_Fresh"
+      ],
+      "path_count": 11,
+      "sha256_unique_in_cap12": 11
+    },
+    {
+      "basename": "image577.jpg",
+      "folders": [
+        "Banana_Rotten",
+        "Kaki_Fresh",
+        "Peach_Fresh",
+        "Pear_Fresh",
+        "Tomato_Fresh",
+        "Tomato_Rotten"
+      ],
+      "path_count": 6,
+      "sha256_unique_in_cap12": 6
+    }
+  ],
+  "phash_analysis": {
+    "available": true,
+    "collision_group_count": 4164,
+    "max_bucket_size": 479,
+    "median_bucket_size": 2.0,
+    "representative_buckets": [
+      {
+        "label": "small_n2",
+        "phash": "801d167a7b357656",
+        "bucket_size": 2,
+        "top_folders": [
+          [
+            "Apple_Rotten",
+            2
+          ]
+        ],
+        "unique_sha256_in_sample": 2,
+        "sample_paths": [
+          "Freshness44/Apple_Rotten/rottenApple (328)1.jpg",
+          "Freshness44/Apple_Rotten/translation_Screen Shot 2018-06-07 at 2.20.29 PM.jpg"
+        ]
+      },
+      {
+        "label": "medium_n10",
+        "phash": "8bd0f42f4bd0237a",
+        "bucket_size": 10,
+        "top_folders": [
+          [
+            "Tomato_Rotten",
+            10
+          ]
+        ],
+        "unique_sha256_in_sample": 10,
+        "sample_paths": [
+          "Freshness44/Tomato_Rotten/Image711.jpg",
+          "Freshness44/Tomato_Rotten/Image699.jpg",
+          "Freshness44/Tomato_Rotten/Image705.jpg"
+        ]
+      },
+      {
+        "label": "large_max",
+        "phash": "b133ce6799cc6498",
+        "bucket_size": 479,
+        "top_folders": [
+          [
+            "Pear_Fresh",
+            479
+          ]
+        ],
+        "unique_sha256_in_sample": 20,
+        "sample_paths": [
+          "Freshness44/Pear_Fresh/Image159.jpg",
+          "Freshness44/Pear_Fresh/Image693.jpg",
+          "Freshness44/Pear_Fresh/Image213.jpg"
+        ]
+      }
+    ]
+  }
+}

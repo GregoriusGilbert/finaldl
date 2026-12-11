@@ -1,0 +1,10 @@
+{
+  "model_name": "efficientnet_b0",
+  "dataset_id": "siavash93/freshness44",
+  "manifest_dir": "data/splits/freshness44",
+  "label_mapping_path": "reports/dataset_preparation/label_mapping.json",
+  "seed": 42,
+  "class_weighting": "inverse_frequency_from_train_only",
+  "preprocessing": "letterbox_224_imagenet_norm",
+  "augment_train": true
+}

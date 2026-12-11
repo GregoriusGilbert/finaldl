@@ -257,8 +257,8 @@ logs/
 .cursor/
 .agents/
 .claude/
-scripts/
 automation/
 skills-lock.json
 AGENTS.md
 docs/agent-workflow/
+testing/
